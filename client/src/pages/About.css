@@ -1,0 +1,150 @@
+
+.about-page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 55px 25px;
+  color: #f5f1e8;
+}
+
+.about-header {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.about-label {
+  color: #c9a24e;
+  letter-spacing: 5px;
+  font-weight: bold;
+}
+
+.about-header h1 {
+  font-size: clamp(30px, 5vw, 48px);
+  margin: 18px 0;
+}
+
+.about-header p {
+  color: #aaa;
+}
+
+.mental-author {
+  position: relative;
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto 70px;
+  padding: 55px 35px;
+  background: linear-gradient(145deg, #242019, #111);
+  border: 2px solid #b99445;
+  border-radius: 18px;
+  box-shadow: 0 15px 50px #0008;
+}
+
+.crown {
+  font-size: 65px;
+  color: #e0b84f;
+  margin-bottom: 15px;
+}
+
+.mental-label {
+  color: #d8b45c;
+  letter-spacing: 3px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.mental-author h2 {
+  font-size: clamp(30px, 5vw, 42px);
+  color: #e5c16c;
+  margin: 22px 0 8px;
+}
+
+.mental-author h3 {
+  color: #fff;
+  font-size: 19px;
+}
+
+.mental-author p {
+  color: #bbb;
+  line-height: 1.8;
+  max-width: 550px;
+  margin: 25px auto;
+}
+
+.gold-line {
+  width: 100px;
+  height: 2px;
+  background: #c9a24e;
+  margin: 30px auto;
+}
+
+.royal-signature {
+  font-size: 11px;
+  letter-spacing: 4px;
+  color: #d4b15f;
+}
+
+.authors-section {
+  text-align: center;
+}
+
+.authors-section > h2 {
+  font-size: 30px;
+  margin-bottom: 35px;
+}
+
+.authors-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+.author-card {
+  background: #1b1b1b;
+  border: 1px solid #39332a;
+  border-radius: 14px;
+  padding: 35px 20px;
+  transition: 0.3s;
+}
+
+.author-card:hover {
+  border-color: #c9a24e;
+  transform: translateY(-5px);
+}
+
+.author-icon {
+  color: #c9a24e;
+  font-size: 45px;
+  margin-bottom: 15px;
+}
+
+.author-card h3 {
+  font-size: 19px;
+}
+
+.author-card span {
+  color: #c9a24e;
+  font-size: 14px;
+}
+
+.about-footer {
+  text-align: center;
+  margin-top: 70px;
+  color: #888;
+}
+
+.about-footer span {
+  color: #c9a24e;
+  letter-spacing: 5px;
+  font-weight: bold;
+}
+
+@media (max-width: 600px) {
+  .authors-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mental-author {
+    padding: 40px 20px;
+  }
+}

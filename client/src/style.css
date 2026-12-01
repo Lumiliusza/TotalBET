@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #101010;
+  color: #ffffff;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.main-content {
+  max-width: 1400px;
+  margin: auto;
+  padding: 35px;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.gold {
+  color: #d8ad58;
+}
+.navbar {
+  height: 85px;
+  background: #191919;
+  border-bottom: 1px solid #a98542;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: 800;
+  color: white;
+}
+
+.logo span {
+  color: #d8ad58;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: #ccc;
+  transition: 0.2s;
+}
+
+.nav-links a:hover {
+  color: #d8ad58;
+}
+
+.profile-button {
+  width: 43px;
+  height: 43px;
+  border-radius: 50%;
+  background: #d8ad58;
+  color: #151515;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+}
+
+.logout-button {
+  background: transparent;
+  border: 1px solid #d4af37;
+  color: #d4af37;
+  padding: 9px 17px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.logout-button:hover {
+  background: #d4af37;
+  color: #111;
+}
+
+.logout-button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
